@@ -1,6 +1,6 @@
 {
   "candidate": "local-simulator-workspace-dependency-maintenance",
-  "generated_at": "2026-11-27T10:05:22.045641+00:00",
+  "generated_at": "2026-11-27T10:08:06.930909+00:00",
   "source_revision": "a44075e0d5f1afc3e8debe5aebef487e90a85e88",
   "installation_source_revision": "b17529ff2302811495fa191fe9e08fbdb4f9f29d",
   "status": "local-ready; connected/cloud pending",
@@ -106,7 +106,7 @@
     "backend/migrations/003_assistant.sql": "13f2c45a6cd9d723c7aa9eb9bc027c0fb41790340e45e511b3fdf0ed045c9158",
     "backend/migrations/004_automation.sql": "a4669a2ddfb2b85e1b0e34c7b0f6d8e148d10fcc18bd524a62a3ebb0e60a6a91",
     "backend/requirements.in": "4167f842090b2a1386d96d374dc3cee5a6005e260288d26aa4595edd0fe73505",
-    "backend/requirements.lock": "4e183e70b18ca78eed13066d58981404eb83c077883c00ed595361ae3edd3403",
+    "backend/requirements.lock": "fcbfe163011dee92fa5ee93db50af5dbbdecfcceb14efb4ad8a2d9bdc87d1c0c",
     "backend/static/index.html": "edd9eb3b8ad5696d042b45dac87f6e6cbc4cdea1ec878979c54dc758a3f62925",
     "backend/static/workspace.css": "8ae3890fb15abfb78008b50c5489f9e32294935bd4d6885c5c64dfa027d96a3d",
     "backend/static/workspace.js": "71090971779c3850d4d2dc71ba9aa6a3f0f90fdff2b3a2a01cc5eea234e76663",
@@ -268,15 +268,17 @@
   },
   "dependency_maintenance": {
     "changed_files": [
+      "backend/requirements.lock",
       "client/package-lock.json",
       "client/package.json"
     ],
     "previous_candidate": "local-simulator-workspace-rc2",
-    "scope": "Client dependency patch releases only; application sources and recorded qualification evidence are unchanged.",
+    "scope": "Node client and Python backend dependency patch releases only; application sources and recorded baseline qualification evidence are unchanged.",
     "local_validation": [
       "TypeScript build passed",
       "Four deterministic evaluation tests passed",
-      "npm audit: zero known vulnerabilities"
+      "npm audit: zero known vulnerabilities",
+      "Pinned backend requirements audit: zero known vulnerabilities"
     ],
     "acceptance": "The CI workflow reruns domain/MCP and browser acceptance for the updated dependency candidate. Linked installation and regression reports remain the historical baseline."
   }
