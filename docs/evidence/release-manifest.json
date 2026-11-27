@@ -1,6 +1,6 @@
 {
-  "candidate": "local-simulator-workspace-rc2",
-  "generated_at": "2026-10-13T06:23:18.704444+00:00",
+  "candidate": "local-simulator-workspace-dependency-maintenance",
+  "generated_at": "2026-11-27T10:05:22.045641+00:00",
   "source_revision": "a44075e0d5f1afc3e8debe5aebef487e90a85e88",
   "installation_source_revision": "b17529ff2302811495fa191fe9e08fbdb4f9f29d",
   "status": "local-ready; connected/cloud pending",
@@ -67,8 +67,8 @@
     "xAI live",
     "Azure runtime"
   ],
-  "runtime_unchanged_since_installation": true,
-  "runtime_matches_workspace_regression": true,
+  "runtime_unchanged_since_installation": false,
+  "runtime_matches_workspace_regression": false,
   "exclusions": [
     "this manifest (self reference)",
     "final delivery report (links to manifest)",
@@ -111,8 +111,8 @@
     "backend/static/workspace.css": "8ae3890fb15abfb78008b50c5489f9e32294935bd4d6885c5c64dfa027d96a3d",
     "backend/static/workspace.js": "71090971779c3850d4d2dc71ba9aa6a3f0f90fdff2b3a2a01cc5eea234e76663",
     "client/Dockerfile": "53aced4ad6de40dd48cbf28e1755fe74538b44013cfb93fda7f8e4f0bd604261",
-    "client/package-lock.json": "91bc621b6e6b7b9d6e9e26745536ccfdbde3baa63058352fd7b643bf57a096e2",
-    "client/package.json": "27f5d405865530e85af6ad1e5777973e5408c709657a5776c7ee228f5503a729",
+    "client/package-lock.json": "238d76b2b97a1078b53e9e1fcbf4909f24522b72877108c61d42dd189d145c6f",
+    "client/package.json": "6f25520d3c2403936cf3ef371af6632f93eaa52cefac3a31acd5889ae5277924",
     "client/src/assistant-cli.ts": "49a836a0f4dddf281dacad494c11a3a58ac26d72ba225d8fb9ca89be96a69144",
     "client/src/automation-cli.ts": "3712d58526f32895a3ed0ea4b5f59b946700f7757df3067dc319c23fb7d3cdce",
     "client/src/consumer-examples.ts": "cc1ab2c0b9eeff93aa6d8541d79bd09048161c69fa9d745938d78ddea91ae055",
@@ -265,5 +265,19 @@
     "tests/test_skill_contracts.py": "44e779b946fe57878b6eebd2802d47dffaabec80837da2457dfe30928f4a70e4",
     "tests/test_smoke.py": "b6c6168d0968bacd423b889caa715b615f469c5932b0638abc723145582b8239",
     "tests/test_workspace.py": "23710204624a26a153751c2b2e2cc96d27d2fa61b4ee44880e8f581783292ad6"
+  },
+  "dependency_maintenance": {
+    "changed_files": [
+      "client/package-lock.json",
+      "client/package.json"
+    ],
+    "previous_candidate": "local-simulator-workspace-rc2",
+    "scope": "Client dependency patch releases only; application sources and recorded qualification evidence are unchanged.",
+    "local_validation": [
+      "TypeScript build passed",
+      "Four deterministic evaluation tests passed",
+      "npm audit: zero known vulnerabilities"
+    ],
+    "acceptance": "The CI workflow reruns domain/MCP and browser acceptance for the updated dependency candidate. Linked installation and regression reports remain the historical baseline."
   }
 }
